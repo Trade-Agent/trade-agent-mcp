@@ -14,6 +14,12 @@
   <a href="https://github.com/trade-it-inc/skills">For developers</a>
 </p>
 
+<p align="center">
+  <a href="https://glama.ai/mcp/connectors/app.tradeit/mcp">
+    <img src="https://glama.ai/mcp/connectors/app.tradeit/mcp/badges/score.svg" alt="Glama Badge">
+  </a>
+</p>
+
 Review brokerage accounts, holdings, and orders, look up assets, and review stock, options, crypto, and futures trades with your AI assistant. The **Trade It** plugin bundles a hosted MCP connection and a workflow skill. Available tools depend on your client and permissions.
 
 Building a product with our SDK or API? Use **[Trade It Developer](https://github.com/trade-it-inc/skills)**. Both offerings are available through the shared Trade It marketplace in Codex and Claude Code.
